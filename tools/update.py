@@ -13,7 +13,7 @@ def _update_java_sources() -> None:
     source_file_path = DOWNLOADS_DIR.joinpath(f'bitsnpicas-{sha}.zip')
     if not source_file_path.exists():
         asset_url = f'https://github.com/kreativekorp/bitsnpicas/archive/{sha}.zip'
-        logger.info("Start download: '{}'", asset_url)
+        logger.info('Start download: {!r}', asset_url)
         DOWNLOADS_DIR.mkdir(parents=True, exist_ok=True)
         download_util.download_file(asset_url, source_file_path)
     else:
